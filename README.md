@@ -47,6 +47,7 @@
 - [SeatGuru](https://www.seatguru.com/) - Check airplane seat maps and reviews to choose the best seat.
 - [TripIt](https://www.tripit.com/) - An app that organizes your travel plans into one simple itinerary.
 - [Kayak Explore](https://www.kayak.com/explore) - A tool that shows you where you can fly within your budget.
+- [IMBA Wallet](https://imbawallet.com/) - Virtual Visa/Mastercard cards (Apple Pay & Google Pay) and instant 150+ country travel eSIMs funded with USDT, TON, or BTC.
 
 ## Loyalty Programs
 
