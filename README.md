@@ -47,6 +47,7 @@
 - [SeatGuru](https://www.seatguru.com/) - Check airplane seat maps and reviews to choose the best seat.
 - [TripIt](https://www.tripit.com/) - An app that organizes your travel plans into one simple itinerary.
 - [Kayak Explore](https://www.kayak.com/explore) - A tool that shows you where you can fly within your budget.
+- [Points & Stays True-Cost Calculator](https://pointsandstays.com/calculator/) - Free client-side break-even calculator for all-inclusive resort hidden fees, club upgrades, and hotel/airline card annual value, plus CC BY 4.0 open fee datasets.
 
 ## Loyalty Programs
 
