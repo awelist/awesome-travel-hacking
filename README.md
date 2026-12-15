@@ -62,6 +62,7 @@
 - [Nomadic Matt's Guide to Travel Hacking](https://www.nomadicmatt.com/travel-tips/travel-hacking/) - Tips and advice from a seasoned travel hacker.
 - [FlyerTalk Forums](https://www.flyertalk.com/) - A forum for discussing points, miles, and travel deals.
 - [The Frequent Miler](https://frequentmiler.com/) - A blog that covers points and miles deals, promotions, and strategies.
+- [Japan Dome Concert Regional Arbitrage & Ticketing Guide](https://sparrowwwwwww.github.io/japan-concert-ticketing-guide/price-study-2027.html) - Open CC-BY benchmark by [TIXVOY](https://tixvoy.com/en) auditing 7,474 Japan concert listings to show how flying to Sapporo or Fukuoka domes or picking Sunday shows cuts ticket costs by 38%–65.6%.
 
 ## Communities and Forums
 
