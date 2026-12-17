@@ -42,6 +42,7 @@
 
 ## Tools and Apps
 
+- [UK Airline Cabin Bag Dimensions (2026 Open Dataset & Checker)](https://github.com/saerda8/uk-airline-cabin-bag-dimensions-2026) - Free MIT-licensed JSON/CSV dataset, CLI and web sizer checker covering Ryanair 40x30x20, Wizz Air, easyJet 45x36x20, BA and Jet2 free underseat limits to avoid gate fees.
 - [AwardWallet](https://awardwallet.com/) - A tool for tracking your loyalty program balances and points.
 - [Point.me](https://www.point.me/) - A search engine for finding award flight availability across multiple airlines.
 - [SeatGuru](https://www.seatguru.com/) - Check airplane seat maps and reviews to choose the best seat.
