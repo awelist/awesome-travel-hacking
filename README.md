@@ -43,6 +43,7 @@
 ## Tools and Apps
 
 - [AwardWallet](https://awardwallet.com/) - A tool for tracking your loyalty program balances and points.
+- [ChinaTravelEasy](https://www.chinatraveleasy.com/) - Practical toolkit and guides for international travelers visiting China, covering 240-hour visa-free transit rules, foreign-card payment setup, eSIM connectivity, and rail/budget planning.
 - [Point.me](https://www.point.me/) - A search engine for finding award flight availability across multiple airlines.
 - [SeatGuru](https://www.seatguru.com/) - Check airplane seat maps and reviews to choose the best seat.
 - [TripIt](https://www.tripit.com/) - An app that organizes your travel plans into one simple itinerary.
